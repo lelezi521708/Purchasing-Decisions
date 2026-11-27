@@ -1,0 +1,16 @@
+services:
+  comp7503-mongo:
+    image: mongo@sha256:6657bf2413fefc5be649390318f5b4cd7328e982722f8ce2ac6dfa6f0a42cb03
+    volumes:
+      - pricewatch_database:/data/db
+      - ./database:/backup:ro
+  nodered:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:1882:1880"
+    depends_on:
+      - comp7503-mongo
+volumes:
+  pricewatch_database:

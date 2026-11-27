@@ -1,0 +1,65 @@
+[
+  {
+    "code": "AEON",
+    "file": "AEON.png",
+    "source_page": "https://en.wikipedia.org/wiki/AEON_Stores",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/AeonLogo.svg/250px-AeonLogo.svg.png",
+    "bytes": 7365
+  },
+  {
+    "code": "WELLCOME",
+    "file": "WELLCOME.png",
+    "source_page": "https://www.dfiretailgroup.com/en/our-businesses/food/",
+    "image_url": "https://www.dfiretailgroup.com/media/rnfmzi2w/dfi-business-food-wellcome.png",
+    "bytes": 5028
+  },
+  {
+    "code": "JASONS",
+    "file": "JASONS.png",
+    "source_page": "https://www.dfiretailgroup.com/en/our-businesses/food/",
+    "image_url": "https://www.dfiretailgroup.com/media/vpchz1md/dfi-business-food-market-place.png",
+    "bytes": 3570
+  },
+  {
+    "code": "MANNINGS",
+    "file": "MANNINGS.png",
+    "source_page": "https://www.dfiretailgroup.com/en/our-businesses/health-and-beauty/",
+    "image_url": "https://www.dfiretailgroup.com/media/4pscmj43/dfi-business-health-and-beauty-mannings.png",
+    "bytes": 5740
+  },
+  {
+    "code": "SASA",
+    "file": "SASA.png",
+    "source_page": "https://www.sasa.com.hk/",
+    "image_url": "https://cms-static.cdn.91app.hk/images/original/17/77cbf5b3-54bb-4710-a383-4e4f36302618-1765160784-uecg2dclbo_d.png",
+    "bytes": 14750
+  },
+  {
+    "code": "LUNGFUNG",
+    "file": "LUNGFUNG.png",
+    "source_page": "https://www.lungfung.hk/",
+    "image_url": "https://www.lungfung.hk/wp-content/uploads/2025/10/cropped-LF-LOGO2-192x192.png",
+    "bytes": 2371
+  },
+  {
+    "code": "PARKNSHOP",
+    "file": "PARKNSHOP.png",
+    "source_page": "https://en.wikipedia.org/wiki/ParknShop",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/25/ParkNShopLogo.svg/250px-ParkNShopLogo.svg.png",
+    "bytes": 5359
+  },
+  {
+    "code": "WATSONS",
+    "file": "WATSONS.png",
+    "source_page": "https://en.wikipedia.org/wiki/Watsons",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Watsons_logotype.svg/250px-Watsons_logotype.svg.png",
+    "bytes": 7209
+  },
+  {
+    "code": "DCHFOOD",
+    "file": "DCHFOOD.png",
+    "source_page": "https://zh.wikipedia.org/wiki/大昌食品市場",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/zh/thumb/2/24/DCH_Food_logo.svg/250px-DCH_Food_logo.svg.png",
+    "bytes": 29219
+  }
+]

@@ -40,7 +40,7 @@ Prices   Insights  analysis
   Browser-local Favorites
 ```
 
-The system is intentionally local. Node-RED and MongoDB communicate through the Docker network `comp7503-net`; the browser talks to Node-RED at `http://localhost:1880`.
+The system is intentionally local. Node-RED and MongoDB communicate through the Docker network; the browser talks to Node-RED at `http://localhost:1882` for the final reproducible package.
 
 ## Technology
 
@@ -54,7 +54,27 @@ The system is intentionally local. Node-RED and MongoDB communicate through the 
 
 ## Quick start on macOS
 
-### 1. Start Docker services
+### Final reproducible package (recommended)
+
+The verified final snapshot is 2026-11-21 16:12:35 HKT (34 batches and 864,729 history records). From `submission/`, run:
+
+```bash
+cd submission
+docker compose -p pricewatch-submission up -d comp7503-mongo
+docker compose -p pricewatch-submission exec -T comp7503-mongo mongorestore --archive=/backup/comp7503.archive.gz --gzip
+docker compose -p pricewatch-submission up -d --build nodered
+```
+
+The archive is supplied separately in the Moodle submission package because it is a large data snapshot. The verified URLs are:
+
+- Editor: http://localhost:1882
+- Current Prices: http://localhost:1882/dashboard/prices
+- Category Insights: http://localhost:1882/dashboard/categories
+- Price History: http://localhost:1882/dashboard/history
+
+`submission/VERIFICATION.json` records the final counts and checks. The old handover files are kept in `archive/pre-final-20261126/` for recovery only.
+
+### 1. Start Docker services (manual development setup)
 
 If the services do not already exist, run:
 
@@ -113,9 +133,9 @@ Import the complete flow as a replacement in a clean environment. Do not append 
 
 ### 5. Open the application
 
-- [Current Prices](http://localhost:1880/dashboard/prices)
-- [Category Insights](http://localhost:1880/dashboard/categories)
-- [Price History](http://localhost:1880/dashboard/history)
+- [Current Prices](http://localhost:1882/dashboard/prices)
+- [Category Insights](http://localhost:1882/dashboard/categories)
+- [Price History](http://localhost:1882/dashboard/history)
 
 ## Data setup
 
@@ -154,13 +174,15 @@ Only use these commands with an empty or intentionally prepared local database. 
 ├── docs/
 │   ├── ARCHITECTURE.md
 │   ├── DATA_MODEL.md
-│   ├── RUNNING.md
-│   └── setup/
-│       ├── START_HERE_MAC.md
-│       └── MANIFEST.json
+│   └── RUNNING.md
 ├── flows/
-│   ├── PriceWatch_latest.json
-│   └── B_Category_Insights_View.vue
+│   └── PriceWatch_latest.json
+├── submission/
+│   ├── Dockerfile
+│   ├── compose.yaml
+│   ├── SETUP_AND_RESTORE.md
+│   └── VERIFICATION.json
+├── archive/pre-final-20261126/
 ├── scripts/
 │   ├── import_update.js
 │   ├── VALIDATION.json
@@ -174,11 +196,9 @@ Only use these commands with an empty or intentionally prepared local database. 
     └── update_tests.cjs
 ```
 
-`flows/PriceWatch_latest.json` is the runnable application flow. The files in
-`scripts/ui/` are readable copies of the page-level UI logic, while the flow
-JSON remains the single source to import into Node-RED. `scripts/import_update.js`
-and `scripts/VALIDATION.json` support a separately supplied MongoDB data update;
-the large raw history files are deliberately excluded from this repository.
+`flows/PriceWatch_latest.json` is the latest runnable Node-RED flow. The `submission/`
+folder contains the final reproducible Docker setup and verification record. Previous
+handover-only files are archived rather than silently discarded.
 
 ## Testing
 

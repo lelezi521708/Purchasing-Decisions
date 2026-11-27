@@ -1,0 +1,35 @@
+{
+  "verifiedOn": "2026-11-26",
+  "datasetCutoffHongKong": "2026-11-21 16:12:35.595",
+  "batches": 34,
+  "historyRecords": 864729,
+  "restoreDocuments": 867505,
+  "restoreFailures": 0,
+  "dockerfileBuild": "passed",
+  "flowNodes": 93,
+  "nodeIdentifiersAndWireTargets": "passed",
+  "functionAndTemplateSyntax": "passed",
+  "dashboardRoutes": {
+    "prices": 200,
+    "categories": 200,
+    "history": 200
+  },
+  "groceriesImage": 200,
+  "productQuery": "P000005293: 34 batches, 9 merchant series",
+  "correlationAPI": {
+    "merchants": [
+      "JASONS",
+      "WELLCOME"
+    ],
+    "pairs": 53048,
+    "changed": 2245,
+    "r": 0.9834268062142758,
+    "sensitivityPairs": 52227,
+    "sensitivityR": 0.9403570299655053
+  },
+  "independentAnalysis": "Python calculation agrees with application API",
+  "automaticCollection": "paused; counts unchanged after startup",
+  "browserInteraction": "new charts visually confirmed by user in development environment; full interaction regression not repeated on packaged environment",
+  "report": "not included; add final report to report/ before submission",
+  "firstBuildRequiresInternet": true
+}
